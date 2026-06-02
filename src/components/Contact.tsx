@@ -27,7 +27,7 @@ const Contact = () => {
             <h4>Social</h4>
 
             <a
-              href="https://github.com/sumanthreddy550"
+              href="https://github.com/sumanthreddy55"
               target="_blank"
               data-cursor="disable"
               className="contact-social"
