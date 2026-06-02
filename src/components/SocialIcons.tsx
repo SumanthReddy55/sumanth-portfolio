@@ -58,7 +58,7 @@ const SocialIcons = () => {
     <div className="icons-section">
       <div className="social-icons" data-cursor="icons" id="social">
         <span>
-          <a href="https://github.com/sumanthreddy550" target="_blank">
+          <a href="https://github.com/sumanthreddy55" target="_blank">
             <FaGithub />
           </a>
         </span>
