@@ -46,7 +46,7 @@ const Navbar = () => {
           SB
         </a>
         <a
-          href="mailto:sumanthreddy550@gmail.com"
+          href="mailto:sumanthkumar.bommireddy@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
         >
