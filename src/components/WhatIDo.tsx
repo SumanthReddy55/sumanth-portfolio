@@ -90,8 +90,8 @@ const WhatIDo = () => {
               <h3>FRONTEND</h3>
               <h4>AI-Powered Risk Prediction Interfaces</h4>
               <p>
-                -> Built interactive Power BI dashboards to display machine learning predictions, population health KPIs, and model performance metrics, helping clinical teams understand insights without technical support.
-                -> Designed user-friendly interfaces for Heart Disease, Diabetes Risk, and Hospital Readmission applications, presenting patient risk scores and SHAP-based explanations clearly.
+                Built interactive Power BI dashboards to display machine learning predictions, population health KPIs, and model performance metrics, helping clinical teams understand insights without technical support.
+                Designed user-friendly interfaces for Heart Disease, Diabetes Risk, and Hospital Readmission applications, presenting patient risk scores and SHAP-based explanations clearly.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
@@ -129,8 +129,8 @@ const WhatIDo = () => {
               <h3>BACKEND</h3>
               <h4>Scalable Machine Learning REST APIs</h4>
               <p>
-                -> Developed scalable REST APIs using FastAPI and Flask to serve machine learning predictions, document-processing workflows, and healthcare risk-scoring applications.
-                -> Built secure backend pipelines using Python, PostgreSQL, AWS, Docker, and Kubernetes to support high-volume data processing and reliable production deployments.
+                Developed scalable REST APIs using FastAPI and Flask to serve machine learning predictions, document-processing workflows, and healthcare risk-scoring applications.
+                Built secure backend pipelines using Python, PostgreSQL, AWS, Docker, and Kubernetes to support high-volume data processing and reliable production deployments.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
