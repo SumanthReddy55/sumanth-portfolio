@@ -13,8 +13,8 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Email</h4>
             <p>
-              <a href="mailto:sumanthreddy550@gmail.com" data-cursor="disable">
-                sumanthreddy550@gmail.com
+              <a href="mailto:sumanthkumar.bommireddy@gmail.com" data-cursor="disable">
+                sumanthkumar.bommireddy@gmail.com
               </a>
             </p>
 
