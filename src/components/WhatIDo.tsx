@@ -88,10 +88,10 @@ const WhatIDo = () => {
 
             <div className="what-content-in">
               <h3>FRONTEND</h3>
-              <h4>Building Interactive UIs</h4>
+              <h4>AI-Powered Risk Prediction Interfaces</h4>
               <p>
-                Crafting performant, responsive interfaces with modern frameworks.
-                From SPAs to micro-frontends, I deliver pixel-perfect experiences.
+                -> Built interactive Power BI dashboards to display machine learning predictions, population health KPIs, and model performance metrics, helping clinical teams understand insights without technical support.
+                -> Designed user-friendly interfaces for Heart Disease, Diabetes Risk, and Hospital Readmission applications, presenting patient risk scores and SHAP-based explanations clearly.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
@@ -127,10 +127,10 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
             <div className="what-content-in">
               <h3>BACKEND</h3>
-              <h4>Scalable Server Architecture</h4>
+              <h4>Scalable Machine Learning REST APIs</h4>
               <p>
-                Designing robust APIs and microservices. From CMS platforms to
-                complex business logic, I build backends that scale.
+                -> Developed scalable REST APIs using FastAPI and Flask to serve machine learning predictions, document-processing workflows, and healthcare risk-scoring applications.
+                -> Built secure backend pipelines using Python, PostgreSQL, AWS, Docker, and Kubernetes to support high-volume data processing and reliable production deployments.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
