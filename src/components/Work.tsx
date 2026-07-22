@@ -17,9 +17,9 @@ const projects = [
     image: "/images/radix.png",
   },
   {
-    title: "Streaming ML Pipeline",
-    category: "Data Engineering + ML",
-    tools: ["PySpark", "Kafka", "Airflow"],
+    title: "AI Powered Document Processing System",
+    category: "Data Engineering + AI Systems",
+    tools: ["GenAI", "LangChain", "LangGraph", "RAG", "Pinecone"],
     image: "/images/bond.png",
   },
   {
