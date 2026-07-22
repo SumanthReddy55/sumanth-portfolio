@@ -49,14 +49,15 @@ const Career = () => {
             </div>
 
             <p>
-              -> Developed end-to-end ML pipelines using TensorFlow and Scikit-learn for financial fraud detection and credit risk assessment, 
-              achieving high accuracy through feature engineering, hyperparameter tuning, and cross-validation techniques.
-              -> Built production-ready deep learning models using TensorFlow and XGBoost with MLflow for experiment tracking, implementing A/B 
-              testing frameworks and monitoring systems that reduced prediction latency by 40%.
-              -> Engineered scalable MLOps infrastructure on GCP using Vertex AI and Docker containers, establishing CI/CD pipelines for automated 
-              model deployment, version control, and drift detection across production environments.
-              -> Performed comprehensive data analysis using Pandas, NumPy, and Matplotlib on 10M+ financial records and designed transformer-based
-              models for algorithmic trading using Hugging Face, delivering ensemble XGBoost insights and $2M in savings.
+              • Developed end-to-end ML pipelines using TensorFlow and Scikit-learn for financial fraud detection and credit risk assessment, achieving high
+                accuracy through feature engineering, hyperparameter tuning, and cross-validation techniques.
+              • Built production-ready deep learning models using TensorFlow and XGBoost with MLflow for experiment tracking, implementing A/B testing
+                frameworks and monitoring systems that reduced prediction latency by 40%.
+              • Engineered scalable MLOps infrastructure on GCP using Vertex AI and Docker containers, establishing CI/CD pipelines for automated model
+                deployment, version control, and drift detection across production environments.
+              • Performed comprehensive data analysis using Pandas, NumPy, and Matplotlib on 10M+ financial records and designed transformer-based
+                models for algorithmic trading using Hugging Face, delivering ensemble XGBoost insights and $2M in savings.
+
             </p>
           </div>
 
