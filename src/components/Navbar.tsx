@@ -50,7 +50,7 @@ const Navbar = () => {
           className="navbar-connect"
           data-cursor="disable"
         >
-          sumanthreddy550@gmail.com
+          sumanthkumar.bommireddy@gmail.com
         </a>
         <ul>
           <li>
